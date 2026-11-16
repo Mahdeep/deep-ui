@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نمونهٔ فارسی Deep UI</title>
+  <link rel="stylesheet" href="../dist/css/core.min.css"><link rel="stylesheet" href="../dist/css/buttons.min.css"><link rel="stylesheet" href="../dist/css/navigation.min.css"><link rel="stylesheet" href="../dist/css/drawer.min.css">
+  <link rel="stylesheet" href="./example.css"><script type="module" src="./rtl.js"></script>
+</head>
+<body class="du-scope">
+  <main class="du-container du-stack">
+    <p class="du-text du-text--muted"><bdi>Deep UI · v0.1.0</bdi></p>
+    <h1 class="du-heading">یک پایهٔ کوچک، برای هر دو جهت.</h1>
+    <p class="du-text">این نمونه از فایل‌های واقعی کتابخانه استفاده می‌کند. هیچ فونت یا تصویر خارجی دریافت نمی‌شود.</p>
+    <div class="example-actions"><button type="button" class="du-button du-button--secondary" id="example-direction" hidden aria-pressed="true">جهت: راست به چپ</button><a class="du-button" href="#example-fallback" data-du-drawer-open aria-controls="example-dialog" aria-expanded="false">باز کردن پنل</a></div>
+    <div class="du-grid du-grid--3"><section class="example-cell"><h2>چیدمان</h2><p>فاصله‌ها با جهت نوشتار هماهنگ‌اند.</p></section><section class="example-cell"><h2>تایپوگرافی</h2><p>فونت از پروژهٔ میزبان به ارث می‌رسد.</p></section><section class="example-cell"><h2>شناسهٔ ترکیبی</h2><p>کد نمونه: <bdi>UI-024-A</bdi></p></section></div>
+    <div><button type="button" class="du-button du-button--secondary" data-du-dropdown aria-controls="example-links" aria-expanded="false">پیوندهای نمونه</button><nav id="example-links" data-du-dropdown-panel aria-label="پیوندهای نمونه"><ul class="du-navigation"><li><a href="#example-note">یادداشت دسترس‌پذیری</a></li><li><a href="#example-fallback">محتوای جایگزین</a></li></ul></nav></div>
+    <section id="example-note"><h2>دسترس‌پذیری</h2><p>باز و بسته کردن فهرست، کلید Escape و بازگشت فوکوس را امتحان کنید. محتوای جایگزین بدون جاوااسکریپت در دسترس است.</p></section>
+    <dialog class="du-drawer example-dialog" id="example-dialog" data-du-drawer aria-labelledby="example-title"><div class="du-drawer__body du-stack"><h2 id="example-title">پنل نمونه</h2><p>این پنل از dialog بومی مرورگر استفاده می‌کند.</p><button type="button" class="du-button" data-du-drawer-close data-du-autofocus>بستن پنل</button></div></dialog>
+    <details id="example-fallback"><summary>محتوای جایگزین پنل</summary><p>همان توضیحات بدون نیاز به جاوااسکریپت نیز قابل خواندن است.</p></details>
+  </main>
+</body>
+</html>

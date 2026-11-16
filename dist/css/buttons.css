@@ -1,0 +1,29 @@
+/*! Deep UI v0.1.0 | GPL-2.0-or-later | See LICENSE */
+.du-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--du-space-2);
+  min-block-size: 2.75rem;
+  padding-block: var(--du-space-2);
+  padding-inline: var(--du-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--du-radius);
+  background: var(--du-color-primary);
+  color: var(--du-color-on-primary);
+  font-family: var(--du-font-family);
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.du-button--secondary { background: var(--du-color-surface); color: var(--du-color-primary); border-color: currentColor; }
+@media (hover: hover) {
+  .du-button:hover { background: var(--du-color-primary-hover); color: var(--du-color-on-primary); }
+}
+.du-button:focus-visible { outline: 3px solid var(--du-color-focus); outline-offset: 3px; }
+.du-button:disabled { opacity: 0.55; cursor: not-allowed; }
+@media (forced-colors: active) {
+  .du-button { border-color: ButtonText; }
+}
+

@@ -1,0 +1,7 @@
+body { margin: 0; padding-block: 3rem; color: #203433; background: #f6f9f7; font-family: system-ui, sans-serif; line-height: 1.9; }
+h2 { font-size: 1.125rem; }
+.example-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+.example-cell { padding: 1.5rem; border: 1px solid #c5d1cd; border-radius: 0.75rem; background: #fff; }
+.example-dialog { max-inline-size: min(28rem, 90vw); max-block-size: 90dvh; padding: 1.5rem; border-radius: 1rem; }
+nav a { color: #006e69; }
+:where(a, button, summary):focus-visible { outline: 3px solid #005fcc; outline-offset: 3px; }

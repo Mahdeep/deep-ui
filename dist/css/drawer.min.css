@@ -1,0 +1,2 @@
+/*! Deep UI v0.1.0 | GPL-2.0-or-later | See LICENSE */
+.du-drawer{box-sizing:border-box;color:inherit;background:var(--du-color-surface, #fff);border:0;padding:0}.du-drawer:not([open]){display:none}.du-drawer[open]{display:flex;flex-direction:column}.du-drawer::backdrop{background:#0d22217a}.du-drawer__body{min-block-size:0;overflow-y:auto;overscroll-behavior:contain}@media(prefers-reduced-motion:no-preference){.du-drawer[open]{animation:du-drawer-enter .18s ease-out}@keyframes du-drawer-enter{0%{opacity:0;transform:translateY(1rem)}to{opacity:1;transform:translateY(0)}}}

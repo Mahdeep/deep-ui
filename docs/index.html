@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Deep UI: a modular CSS and vanilla JavaScript library. Super Lightweight. RTL-First. Framework-Free.">
+  <title>Deep UI — Built for either direction</title>
+  {{STYLES}}
+  <link rel="stylesheet" href="./site.css">
+  <script type="module" src="./site.js"></script>
+</head>
+<body class="du-scope" data-theme="light">
+  <a class="docs-skip" href="#main">Skip to documentation</a>
+  <header class="docs-header">
+    <a class="docs-brand" href="#top" aria-label="Deep UI home"><span class="docs-mark" aria-hidden="true">du</span>Deep UI <small>0.1.0</small></a>
+    <div class="docs-tools" hidden>
+      <button type="button" id="direction-toggle" aria-pressed="false">Preview: LTR</button>
+      <button type="button" id="theme-toggle" aria-pressed="false">Dark preview</button>
+    </div>
+    {{REPOSITORY}}
+  </header>
+  <div class="docs-shell" id="top">
+    <details class="docs-sidebar" id="contents" open>
+      <summary>Documentation contents</summary>
+      <nav aria-label="Documentation">
+        <p class="docs-nav-label">START HERE</p>
+        <a href="#introduction">Introduction</a><a href="#installation">Getting started</a><a href="#tokens">Design tokens</a>
+        <p class="docs-nav-label">BUILDING BLOCKS</p>
+        {{NAVIGATION}}
+        <p class="docs-nav-label">REFERENCE</p>
+        <a href="#examples">Persian / RTL example</a><a href="#accessibility">Accessibility & compatibility</a><a href="#performance">Measured sizes</a><a href="#licensing">License & publishing</a>
+      </nav>
+      <div class="docs-sidebar-note"><span class="docs-dot"></span> Zero runtime dependencies<br>Local assets. No required fonts.</div>
+    </details>
+    <main id="main" tabindex="-1">
+      <section class="docs-hero" id="introduction">
+        <p class="docs-eyebrow"><span class="docs-dot"></span> SMALL BY DESIGN</p>
+        <h1>Interfaces that follow<br><em>your direction.</em></h1>
+        <p class="docs-lead">Super Lightweight. RTL-First. Framework-Free.</p>
+        <p class="docs-intro">A focused set of CSS primitives and vanilla JavaScript interactions. Start with a small core. Add only the components your interface needs.</p>
+        <div class="docs-actions"><a class="du-button" href="#installation">Start building <span aria-hidden="true">↗</span></a><a class="du-button du-button--secondary" href="#layout">Explore the components</a></div>
+        <div class="docs-metrics"><div><strong>{{CORE_SIZE}}</strong><span>core CSS · minified + gzip</span></div><div><strong>0</strong><span>runtime dependencies</span></div><div><strong>2 directions</strong><span>one stylesheet</span></div></div>
+        <div class="docs-board demo-preview" dir="ltr" aria-label="Live layout and typography preview">
+          <div class="docs-board-top"><span class="docs-board-label">A SMALL WORKING FOUNDATION</span><span class="docs-chip">CSS + Vanilla JS</span></div>
+          <div class="du-grid du-grid--2 docs-board-grid"><div class="du-stack"><p class="du-text du-text--small">Designed to fit your project</p><h2 class="du-heading" lang="fa" dir="rtl">ساده، سبک، در هر دو جهت.</h2><a class="du-button" href="#tokens">Adjust the tokens</a></div><div class="docs-tile-grid"><div class="docs-tile">01<span>Layout</span></div><div class="docs-tile">02<span>Type</span></div><div class="docs-tile">03<span>Focus</span></div><div class="docs-tile">04<span>Direction</span></div></div></div>
+        </div>
+      </section>
+      <section class="docs-section" id="installation" tabindex="-1">
+        <p class="docs-eyebrow">01 / GET STARTED</p><h2>One scope. Your components.</h2>
+        <p>Download or clone the approved source, then copy <code>dist</code> into your project. There is no published npm release yet. No build step is needed to use the committed assets.</p>
+        <div class="docs-code"><button type="button" data-copy hidden>Copy</button><pre tabindex="0"><code>&lt;link rel="stylesheet" href="./dist/css/core.min.css"&gt;
+&lt;link rel="stylesheet" href="./dist/css/buttons.min.css"&gt;
+&lt;div class="du-scope"&gt;
+  &lt;a class="du-button" href="/about"&gt;About this project&lt;/a&gt;
+&lt;/div&gt;</code></pre></div>
+        <p>For a JavaScript component, import its compiled ES module and initialize it after the markup exists. Nothing auto-starts. Use <code>destroy</code> before reinitializing the same root; do not initialize a disclosure twice through different helpers.</p>
+        <div class="docs-code"><button type="button" data-copy hidden>Copy</button><pre tabindex="0"><code>import { initDropdowns } from './dist/js/dropdown.min.js';
+const dropdowns = initDropdowns(document);
+// Later: dropdowns.destroy();</code></pre></div>
+        <p>For a host project with a bundler, install a local checkout using <code>npm install ./path/to/deep-ui</code>, then import <code>deep-ui/core.css</code> and the components you need. The name is provisional; registry availability is not claimed. See README for source and global-script options.</p>
+        <aside class="docs-note">Core includes tokens, a scoped reset, typography, container, grid and stack. Buttons and every interactive component remain optional. <code>docs-*</code> classes in previews are documentation-only decoration, not library APIs.</aside>
+      </section>
+      <section class="docs-section" id="tokens" tabindex="-1">
+        <p class="docs-eyebrow">02 / FOUNDATIONS</p><h2>Small tokens. Clear ownership.</h2>
+        <p>Tokens are declared on <code>.du-scope</code>, never on <code>:root</code>. Override them on your scope after core CSS. The host typeface is inherited by default. No font files, icon fonts or remote assets are included.</p>
+        <div class="docs-code"><button type="button" data-copy hidden>Copy</button><pre tabindex="0"><code>.my-interface.du-scope {
+  --du-color-primary: #245f56;
+  --du-font-sans: system-ui, sans-serif; /* Optional host preference */
+  --du-container: 72rem;
+  --du-gutter: clamp(1rem, 3vw, 2rem);
+}</code></pre></div>
+        <div class="docs-table-wrap" tabindex="0" role="region" aria-label="Scrollable design tokens"><table><caption>Actual core token defaults</caption><thead><tr><th scope="col">Token</th><th scope="col">Default</th></tr></thead><tbody>{{TOKENS}}</tbody></table></div>
+        <p>Component-specific variables are documented beside their previews. Dark mode on this site is a consumer token override, not a built-in or automatically detected library theme.</p>
+      </section>
+      {{COMPONENTS}}
+      <section class="docs-section" id="examples" tabindex="-1"><p class="docs-eyebrow">TRY IT IN CONTEXT</p><h2>Direction is a first-class input.</h2><p>Use the preview direction switch above to mirror inline layouts without changing DOM order. Persian examples have explicit language metadata; mixed identifiers use <code>bdi</code>. The English documentation itself keeps its reading direction.</p><a class="du-button du-button--secondary" href="./examples/rtl.html">Open the standalone Persian example <span aria-hidden="true">↗</span></a></section>
+      <section class="docs-section" id="accessibility" tabindex="-1"><p class="docs-eyebrow">HONEST LIMITS</p><h2>Native first. Verification matters.</h2><ul class="docs-prose-list"><li>Use semantic HTML, names, unique IDs and visible focus. Keep no-JS content reachable. Controls aim for 44px minimum block size; host layout must preserve adequate inline touch targets.</li><li>Drawer modality relies on native <code>dialog.showModal()</code>. Unsupported browsers retain the anchor fallback. Real browser focus containment, Escape, screen readers and contrast require project testing.</li><li>Target: current Chrome/Edge, Firefox and Safari with logical properties, grid, custom properties, <code>:focus-visible</code>, aspect ratio and native dialog. Build syntax targets Chrome 109 / Firefox 115 / Safari 16.4; this is not a certified browser matrix. Internet Explorer is unsupported.</li><li>Reduced-motion CSS removes drawer entrance motion and slider snapping; slider JavaScript uses instant movement when requested. Native keyboard behavior is preserved.</li><li>DOM simulations verify RTL/LTR interactions and cleanup. They do not establish rendered geometry, screen-reader support or accessibility conformance. Browser visual validation for this release is SKIPPED when no backend is available.</li><li>No form suite, icon library, application menu/menubar, nested mega-menu engine, autoplay or commerce logic is supplied. These are intentional limits, not hidden dependencies.</li></ul></section>
+      <section class="docs-section" id="performance" tabindex="-1"><p class="docs-eyebrow">MEASURED, NOT ASSUMED</p><h2>Know what you ship.</h2><p>Exact bytes including license banners. Raw is the readable distribution file; other columns measure its minified equivalent. Gzip uses Node defaults (level 6); Brotli uses quality 11. Each file is compressed separately. Server settings and actual transfers can differ. Full measurements are in <code>dist/sizes.json</code> and <code>dist/PERFORMANCE.md</code>.</p><div class="docs-table-wrap" tabindex="0" role="region" aria-label="Scrollable asset sizes"><table><caption>Actual component asset bytes</caption><thead><tr><th scope="col">Asset</th><th scope="col">Raw</th><th scope="col">Minified</th><th scope="col">Gzip</th><th scope="col">Brotli</th></tr></thead><tbody>{{SIZES}}</tbody></table></div><p>{{TARGETS}} No mandatory shared JavaScript runtime: load zero JS for CSS-only use. Individual dropdown output includes its small disclosure dependency; importing multiple standalone bundles can duplicate that helper. The aggregate ES module is optional. No automatic CSS tree-shaking or page-speed/Core Web Vitals result is claimed.</p></section>
+      <section class="docs-section" id="licensing" tabindex="-1"><p class="docs-eyebrow">PUBLIC RELEASE REVIEW</p><h2>Source you can inspect.</h2><p>Version 0.1.0 retains GPL-2.0-or-later from the existing independent source package. No change to MIT is asserted. Review the included provenance report and confirm contributor rights before public publication.</p><p><a href="./LICENSE">Read the license</a> and <a href="./THIRD_PARTY_NOTICES">third-party notices</a>. Nothing has been pushed to a remote or published to npm. The documentation workflow remains deployment-gated until the repository owner explicitly opts in.</p></section>
+      <footer class="docs-footer"><a class="docs-brand" href="#top">Deep UI</a><span>0.1.0 · GPL-2.0-or-later · Framework-free</span></footer>
+    </main>
+  </div>
+  <p class="docs-sr-only" id="copy-status" role="status" aria-live="polite"></p>
+</body>
+</html>

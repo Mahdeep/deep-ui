@@ -1,0 +1,6 @@
+/* Only explicitly opted-in elements are reset. No descendant wildcard reset. */
+:where(.du-container, .du-grid, .du-grid > *, .du-button, .du-stack, .du-text, .du-heading) {
+  box-sizing: border-box;
+}
+:where(.du-text, .du-heading) { margin-block: 0; }
+:where(.du-button) { font: inherit; }

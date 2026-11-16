@@ -1,0 +1,142 @@
+{
+  "dist/css/core.css": {
+    "raw": 2154,
+    "gzip": 862,
+    "brotli": 727
+  },
+  "dist/css/core.min.css": {
+    "raw": 1759,
+    "gzip": 731,
+    "brotli": 614
+  },
+  "dist/css/buttons.css": {
+    "raw": 1019,
+    "gzip": 481,
+    "brotli": 388
+  },
+  "dist/css/buttons.min.css": {
+    "raw": 896,
+    "gzip": 449,
+    "brotli": 343
+  },
+  "dist/css/navigation.css": {
+    "raw": 548,
+    "gzip": 334,
+    "brotli": 248
+  },
+  "dist/css/navigation.min.css": {
+    "raw": 500,
+    "gzip": 316,
+    "brotli": 249
+  },
+  "dist/css/drawer.css": {
+    "raw": 670,
+    "gzip": 409,
+    "brotli": 321
+  },
+  "dist/css/drawer.min.css": {
+    "raw": 579,
+    "gzip": 375,
+    "brotli": 303
+  },
+  "dist/css/cards.css": {
+    "raw": 2816,
+    "gzip": 1073,
+    "brotli": 890
+  },
+  "dist/css/cards.min.css": {
+    "raw": 2374,
+    "gzip": 954,
+    "brotli": 794
+  },
+  "dist/css/sections.css": {
+    "raw": 3276,
+    "gzip": 1043,
+    "brotli": 846
+  },
+  "dist/css/sections.min.css": {
+    "raw": 2808,
+    "gzip": 935,
+    "brotli": 768
+  },
+  "dist/css/product-carousel.css": {
+    "raw": 831,
+    "gzip": 452,
+    "brotli": 368
+  },
+  "dist/css/product-carousel.min.css": {
+    "raw": 651,
+    "gzip": 379,
+    "brotli": 295
+  },
+  "dist/css/scroll-slider.css": {
+    "raw": 1172,
+    "gzip": 537,
+    "brotli": 431
+  },
+  "dist/css/scroll-slider.min.css": {
+    "raw": 1053,
+    "gzip": 510,
+    "brotli": 398
+  },
+  "dist/js/deep-ui.js": {
+    "raw": 10567,
+    "gzip": 2706,
+    "brotli": 2353
+  },
+  "dist/js/deep-ui.min.js": {
+    "raw": 5863,
+    "gzip": 2106,
+    "brotli": 1860
+  },
+  "dist/js/disclosure.js": {
+    "raw": 1446,
+    "gzip": 610,
+    "brotli": 505
+  },
+  "dist/js/disclosure.min.js": {
+    "raw": 872,
+    "gzip": 489,
+    "brotli": 399
+  },
+  "dist/js/dropdown.js": {
+    "raw": 4359,
+    "gzip": 1215,
+    "brotli": 1024
+  },
+  "dist/js/dropdown.min.js": {
+    "raw": 2415,
+    "gzip": 930,
+    "brotli": 821
+  },
+  "dist/js/drawer.js": {
+    "raw": 2638,
+    "gzip": 925,
+    "brotli": 784
+  },
+  "dist/js/drawer.min.js": {
+    "raw": 1450,
+    "gzip": 708,
+    "brotli": 582
+  },
+  "dist/js/scroll-slider.js": {
+    "raw": 3185,
+    "gzip": 1166,
+    "brotli": 987
+  },
+  "dist/js/scroll-slider.min.js": {
+    "raw": 1816,
+    "gzip": 915,
+    "brotli": 773
+  },
+  "dist/js/deep-ui.global.js": {
+    "raw": 12150,
+    "gzip": 3090,
+    "brotli": 2696
+  },
+  "dist/js/deep-ui.global.min.js": {
+    "raw": 6322,
+    "gzip": 2330,
+    "brotli": 2068
+  }
+}

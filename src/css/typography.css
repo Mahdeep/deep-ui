@@ -1,0 +1,9 @@
+.du-text, .du-heading {
+  color: var(--du-color-ink);
+  font-family: var(--du-font-family);
+  overflow-wrap: anywhere;
+}
+.du-text { font-size: var(--du-font-size); line-height: var(--du-line-height); }
+.du-heading { font-size: var(--du-font-heading); line-height: 1.55; font-weight: 700; }
+.du-text--muted { color: var(--du-color-muted); }
+.du-text--small { font-size: var(--du-font-small); }

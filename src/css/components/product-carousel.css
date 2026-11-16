@@ -1,0 +1,20 @@
+/* Native overflow + scroll snapping; no autoplay, cloned slides, hidden scrollbar or JS. */
+.du-product-carousel {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(82%, var(--du-product-slide-size, 18rem));
+  gap: var(--du-product-gap, 1.125rem);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: inline proximity;
+  scroll-padding-inline: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding-block: 0.25rem 1rem;
+  padding-inline: 0.25rem;
+}
+.du-product-carousel > * { scroll-snap-align: start; }
+.du-product-carousel:focus-visible { outline: 3px solid var(--du-color-focus, #005fcc); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .du-product-carousel { scroll-snap-type: none; scroll-behavior: auto; }
+}

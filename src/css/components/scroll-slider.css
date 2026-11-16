@@ -1,0 +1,14 @@
+.du-scroll-slider { position: relative; }
+.du-slide-track { display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; overflow-y: hidden; scroll-snap-type: inline proximity; overscroll-behavior-inline: contain; scrollbar-width: thin; }
+.du-scroll-slider[data-du-slider-ready] .du-slide-track { scrollbar-width: none; }
+.du-scroll-slider[data-du-slider-ready] .du-slide-track::-webkit-scrollbar { display: none; }
+.du-slide-track:focus-visible { outline: 3px solid var(--du-color-focus, #005fcc); outline-offset: -3px; }
+.du-slide { min-inline-size: 0; scroll-snap-align: start; position: relative; }
+.du-slider-controls { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.du-slider-controls[hidden] { display: none; }
+.du-slider-controls button { min-inline-size: 44px; min-block-size: 44px; cursor: pointer; font: inherit; }
+.du-slider-dots { display: flex; gap: 0.25rem; }
+.du-slider-controls button:disabled { opacity: 0.45; cursor: default; }
+@media (prefers-reduced-motion: reduce) {
+  .du-slide-track { scroll-behavior: auto; scroll-snap-type: none; }
+}

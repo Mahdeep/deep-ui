@@ -1,0 +1,2 @@
+/*! Deep UI v0.1.0 | GPL-2.0-or-later | See LICENSE */
+.du-navigation,.du-navigation ul{list-style:none;margin-block:0;padding-inline-start:0}.du-navigation a{display:inline-flex;align-items:center;min-block-size:2.75rem;text-decoration:none}.du-navigation button{font:inherit;cursor:pointer}.du-navigation [hidden],[data-du-dropdown-panel][hidden]{display:none!important}.du-navigation a:focus-visible,.du-navigation button:focus-visible{outline:3px solid var(--du-color-focus);outline-offset:-3px}

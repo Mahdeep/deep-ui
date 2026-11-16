@@ -1,0 +1,26 @@
+/* Tokens are opt-in and inherited; add du-scope to a library root. */
+.du-scope {
+  --du-color-ink: #203433;
+  --du-color-muted: #526560;
+  --du-color-surface: #ffffff;
+  --du-color-subtle: #f4f7f6;
+  --du-color-border: #c5d1cd;
+  --du-color-primary: #006e69;
+  --du-color-primary-hover: #005650;
+  --du-color-on-primary: #ffffff;
+  --du-color-focus: #005fcc;
+  --du-font-family: var(--du-font-sans, inherit);
+  --du-font-size: 1rem;
+  --du-font-small: 0.875rem;
+  --du-font-heading: clamp(1.5rem, 1.2rem + 1.5vw, 2.5rem);
+  --du-line-height: 1.8;
+  --du-space-1: 0.25rem;
+  --du-space-2: 0.5rem;
+  --du-space-3: 0.75rem;
+  --du-space-4: 1rem;
+  --du-space-6: 1.5rem;
+  --du-space-8: 2rem;
+  --du-radius: 0.375rem;
+  --du-container: 80rem;
+  --du-gutter: clamp(1rem, 3vw, 2rem);
+}

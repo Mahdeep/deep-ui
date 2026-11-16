@@ -1,0 +1,56 @@
+name: Validate and optionally deploy docs
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      approved:
+        description: 'I approve public publication and source licensing, and confirm successful browser acceptance.'
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deep-ui-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npm run build:docs
+        env:
+          DEEP_UI_REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
+      - run: npm run check
+      - run: npm test
+      - uses: actions/configure-pages@v5
+        if: vars.DEEP_UI_PAGES_ENABLED == 'true' && vars.DEEP_UI_PUBLICATION_APPROVED == 'true' && vars.DEEP_UI_BROWSER_ACCEPTED == 'true' && github.event_name != 'pull_request'
+      - uses: actions/upload-pages-artifact@v3
+        if: vars.DEEP_UI_PAGES_ENABLED == 'true' && vars.DEEP_UI_PUBLICATION_APPROVED == 'true' && vars.DEEP_UI_BROWSER_ACCEPTED == 'true' && github.event_name != 'pull_request'
+        with:
+          path: _site
+  deploy:
+    needs: validate
+    if: vars.DEEP_UI_PAGES_ENABLED == 'true' && vars.DEEP_UI_PUBLICATION_APPROVED == 'true' && vars.DEEP_UI_BROWSER_ACCEPTED == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.approved))
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy approved documentation
+        id: deployment
+        uses: actions/deploy-pages@v4
